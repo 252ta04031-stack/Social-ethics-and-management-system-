@@ -1,0 +1,64 @@
+# Social Ethics Rules Management System
+
+def show_rules():
+    print("\n===== SOCIAL ETHICS RULES =====")
+    print("1. Respect Others")
+    print("   - Treat every person with dignity and kindness.")
+
+    print("\n2. Honesty")
+    print("   - Always speak truth and avoid misleading others.")
+
+    print("\n3. Responsibility")
+    print("   - Accept your duties and consequences of actions.")
+
+    print("\n4. Equality")
+    print("   - Treat everyone fairly without discrimination.")
+
+    print("\n5. Privacy Protection")
+    print("   - Respect personal information and confidentiality.")
+
+    print("\n6. Social Responsibility")
+    print("   - Help society and protect the environment.")
+
+    print("\n7. Digital Ethics")
+    print("   - Use technology safely and respectfully.")
+
+
+def ethics_check():
+    print("\n===== ETHICAL BEHAVIOUR CHECK =====")
+
+    answer = input("Do you respect other people's opinions? (yes/no): ")
+
+    if answer.lower() == "yes":
+        print("Good! Respect is an important social value.")
+    else:
+        print("Try to understand and respect different viewpoints.")
+
+    answer = input("Do you protect others' privacy? (yes/no): ")
+
+    if answer.lower() == "yes":
+        print("Excellent! Privacy protection shows responsibility.")
+    else:
+        print("Always respect personal information.")
+
+
+while True:
+    print("\n===== SOCIAL ETHICS SYSTEM =====")
+    print("1. View Ethics Rules")
+    print("2. Check Ethical Behaviour")
+    print("3. Exit")
+
+    choice = int(input("Enter your choice: "))
+
+    if choice == 1:
+        show_rules()
+
+    elif choice == 2:
+        ethics_check()
+
+    elif choice == 3:
+        print("Thank you for using Social Ethics System.")
+        break
+
+    else:
+        print("Invalid choice! Please try again.")
